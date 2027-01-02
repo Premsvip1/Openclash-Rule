@@ -56,3 +56,33 @@ DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.cloud
+
+# NAME: KuCoin 库币（主站 / 备用站 / 静态资源）
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,kucoin.plus
+DOMAIN-SUFFIX,kucoin.cloud
+DOMAIN-SUFFIX,kc-static.com
+
+# NAME: MEXC 抹茶（主站 / App 接口资源）
+DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,mexc.io
+DOMAIN-SUFFIX,mexcsensors.com
+DOMAIN-SUFFIX,mocortech.com
+
+# NAME: Coinbase（主站 / 专业版接口）
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,coinbase.pro
+
+# NAME: Bitget（主站 / App 接口 / 静态资源）
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,bitgetapps.com
+DOMAIN-SUFFIX,bgstatic.com
+DOMAIN-KEYWORD,bitget
+
+# NAME: Gate.io 芝麻开门（主站 / 新域名 / API 与资源）
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gateimg.com
+DOMAIN-SUFFIX,gatedata.org
+DOMAIN-SUFFIX,gateapi.io
